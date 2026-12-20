@@ -1,0 +1,6 @@
+* text=auto
+*.sh text eol=lf
+Makefile text eol=lf
+*.s text eol=lf
+*.c text eol=lf
+*.py text eol=lf

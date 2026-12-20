@@ -1,0 +1,24 @@
+# Build & packed data artifacts
+build/
+data/
+*.o
+*.hsaco
+*.so
+
+# Media & large binary dumps (host externally or in GitHub Releases)
+*.mp4
+*.webm
+*.bin
+*.gray
+*.u16
+*.xz
+*.wav
+*.pcm
+proof/
+proof_cu/
+proof_siren/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
